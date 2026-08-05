@@ -1,0 +1,23 @@
+vim.wo.number = true --serve para numerar as linhas
+vim.o.relativenumber = true --serve para dar numeros relativos as linhas
+vim.o.cursorline = true --uma barinha na linha a onde o cursor esta
+vim.o.guicursor = 'a:block' --o cursor sempre serra um bloco
+vim.o.shiftwidth = 4 --seta o numero de esapaços durante o codigo
+vim.o.tabstop = 4 --seta os o quanto que o tab espaça
+vim.o.softtabstop = 4 --ajuda nos anteriores
+vim.o.expandtab = true --converte o tab em espaços
+vim.o.mouse = 'a' --abilita o mouse
+vim.o.linebreak = true --abilita a quebra de linha
+vim.o.wrap = false --desativa as linhas infinitas e coplementa o anterior
+vim.o.clipboard = 'unnamedplus' --pode copiar e colar de fora no Neovim
+vim.o.undofile = true --salva o historico para voltar mesmo se salvado
+vim.o.autoindent = true --copia para a mesma linha ao inves de criar uma linha nova
+vim.o.ignorecase = true --ignora letras mausculas ou minusculas nas pesquisa
+vim.o.smartcase = true --faz algo...
+vim.o.showmode = false --desativa a o --INSERT-- pois vc tem o lualine
+vim.o.swapfile = false --nao cria arquivos swap
+vim.o.backup = false --nao cria backups
+vim.opt.formatoptions:remove { 'c', 'r', 'o' } --desativa a criaçao de atalhos nos modos de comando, rescrita e operaçao
+vim.o.updatetime = 250 --deminui o tempo de atulizaçao de 4000 para 250
+vim.o.pumheight = 10 --aumenta o tamanho dos pop ups
+vim.opt.termguicolors = true --seta a cor para realse de grupos
