@@ -12,7 +12,7 @@ return {
     end,
     dependencies = { { 'nvim-mini/mini.icons', opts = {} } },
     lazy = false,
-    vim.keymap.set('n', '<leader>-', '<CMD>Oil<CR>', { desc = 'Open parent directory' }),
-    vim.keymap.set('n', '<leader>e', '<CMD>Oil ~<CR>', { desc = 'Open home directory' }),
+    vim.keymap.set('n', '<leader>-', '<CMD>Oil<CR>', { desc = 'Open parent file' }),
+    vim.keymap.set('n', '<leader>e', '<CMD>Oil ~<CR>', { desc = 'Open home file' }),
   },
 }
