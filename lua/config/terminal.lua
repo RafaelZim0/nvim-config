@@ -25,7 +25,7 @@ function M.buffer()
 end
 
 -- Sai do terminal sem usar ESC
-vim.keymap.set('t', '<C-[>', '<C-\\><C-n>', {
+vim.keymap.set('t', '<C-\\>', '<C-\\><C-n>', {
   desc = 'Sair do modo terminal',
 })
 

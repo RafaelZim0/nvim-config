@@ -82,15 +82,15 @@ return {
 
     -- See `:help telescope.builtin`
     local builtin = require 'telescope.builtin'
-    vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope Help' })
-    vim.keymap.set('n', '<leader>fk', builtin.keymaps, { desc = 'Telescope Keymaps' })
-    vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope Files' })
-    vim.keymap.set('n', '<leader>fs', builtin.builtin, { desc = 'Telescope Select Telescope' })
-    vim.keymap.set('n', '<leader>fw', builtin.grep_string, { desc = 'Telescope current Word' })
+    vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help' })
+    vim.keymap.set('n', '<leader>fk', builtin.keymaps, { desc = 'Telescope keymaps' })
+    vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope files' })
+    vim.keymap.set('n', '<leader>fs', builtin.builtin, { desc = 'Telescope select telescope' })
+    vim.keymap.set('n', '<leader>fw', builtin.grep_string, { desc = 'Telescope current word' })
     vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope by Grep' })
-    vim.keymap.set('n', '<leader>fd', builtin.diagnostics, { desc = 'Telescope Diagnostics' })
-    vim.keymap.set('n', '<leader>fr', builtin.resume, { desc = 'Telescope Resume' })
-    vim.keymap.set('n', '<leader>f.', builtin.oldfiles, { desc = 'Telescope Recent Files ("." for repeat)' })
+    vim.keymap.set('n', '<leader>fd', builtin.diagnostics, { desc = 'Telescope diagnostics' })
+    vim.keymap.set('n', '<leader>fr', '<CMD>Telescope oldfiles<CR>', { desc = 'Telescope oldfiles' })
+    vim.keymap.set('n', '<leader>f.', builtin.oldfiles, { desc = 'Telescope recent files ("." for repeat)' })
     vim.keymap.set('n', '<leader><leader>', builtin.buffers, { desc = 'Find existing buffers' })
 
     -- Slightly advanced example of overriding default behavior and theme
@@ -104,10 +104,10 @@ return {
 
     -- It's also possible to pass additional configuration options.
     --  See `:help telescope.builtin.live_grep()` for information about particular keys
-    vim.keymap.set('n', '<leader>s/', function()
+    vim.keymap.set('n', '<leader>f/', function()
       builtin.live_grep {
         grep_open_files = true,
-        prompt_title = 'Live Grep in Open Files',
+        prompt_title = 'Live grep in open files',
       }
     end, { desc = 'Search in Open Files' })
   end,

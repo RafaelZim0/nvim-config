@@ -30,9 +30,9 @@ return {
     local dashboard = require 'dashboard'
 
     -- Cor do ASCII
-    vim.api.nvim_set_hl(0, 'DashboardHeader', {
-      fg = '#f1fc79', -- azul
-    })
+    -- vim.api.nvim_set_hl(0, 'DashboardHeader', {
+    --   fg = '#f1fc79', -- azul
+    -- })
 
     dashboard.setup {
       theme = 'doom',
@@ -55,26 +55,26 @@ return {
         },
 
         -- Aplica a cor no header
-        header_color = 'DashboardHeader',
+        --header_color = 'DashboardHeader',
 
         -- Botões
         center = {
           {
-            icon = '󰈞  ',
+            icon = '  ',
             desc = 'Find File',
             key = 'f',
             action = 'Telescope find_files',
           },
 
           {
-            icon = '󰈆  ',
+            icon = '󰥔  ',
             desc = 'Recent Files',
             key = 'r',
             action = 'Telescope oldfiles',
           },
 
           {
-            icon = '󰈬  ',
+            icon = '󰭷  ',
             desc = 'find text',
             key = 'g',
             action = 'telescope live_grep',
@@ -85,6 +85,13 @@ return {
             desc = 'config',
             key = 'c',
             action = 'Oil ~/.config/nvim/',
+          },
+
+          {
+            icon = '  ',
+            desc = 'themes',
+            key = 't',
+            action = 'Themery',
           },
 
           {

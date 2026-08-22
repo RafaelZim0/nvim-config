@@ -1,31 +1,24 @@
 return {
-  {
-    -- mostrador de atalhos
-    'folke/which-key.nvim',
-    config = function()
-      require('which-key').setup {
-        preset = 'modern',
-        icons = {
-          breadcrumb = '»',
-          separator = '➜',
-          group = '+',
-        },
-      }
-    end,
-  },
-  {
-    'epwalsh/pomo.nvim',
-    version = '*', -- Recommended, use latest release instead of latest commit
-    lazy = true,
-    cmd = { 'TimerStart', 'TimerRepeat', 'TimerSession' },
-    dependencies = {
-      -- Optional, but highly recommended if you want to use the "Default" timer
-      'rcarriga/nvim-notify',
-    },
-    opts = {
-      -- See below for full list of options 👇
-    },
-  },
+  --  {
+  --    -- timer para o neovim
+  --    'epwalsh/pomo.nvim',
+  --    version = '0.7.0', -- Recommended, use latest release instead of latest commit
+  --    lazy = true,
+  --    cmd = { 'TimerStart', 'TimerRepeat', 'TimerSession' },
+  --    dependencies = {
+  --      -- Optional, but highly recommended if you want to use the "Default" timer
+  --      'rcarriga/nvim-notify',
+  --    },
+  --    opts = {},
+  --    vim.keymap.set('n', '<leader>pt', function()
+  --      vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(':TimerStart ', true, false, true), 'n', false)
+  --    end, { desc = 'Start timer' }),
+  --    vim.keymap.set('n', '<leader>pq', '<CMD>TimerStop<CR>', { desc = 'Quit timer' }),
+  --    vim.keymap.set('n', '<leader>ph', '<CMD>TimerHide<CR>', { desc = 'Hide timer' }),
+  --    vim.keymap.set('n', '<leader>ps', '<CMD>TimerShow<CR>', { desc = 'Show timer' }),
+  --    vim.keymap.set('n', '<leader>pp', '<CMD>TimerPause<CR>', { desc = 'Pause timer' }),
+  --    vim.keymap.set('n', '<leader>pr', '<CMD>TimerResume<CR>', { desc = 'Resume timer' }),
+  --  },
   {
     -- fechamento automatico de pares com aspas, barras etc...
     'windwp/nvim-autopairs',

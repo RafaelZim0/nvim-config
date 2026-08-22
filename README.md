@@ -31,6 +31,7 @@ uma simples e funcional config para todos, extremamente baseada em tudo que gost
 - oil: um explorador de arquivos em forma de buffer, otimo para editar, apagar, criar varios arquivos
 - scrollbar: serve para dar uma sinples barra para saber onde esta no arquivo
 - telescope: permite buscar por um arquivo em todo o seu computador alem de palavras, diretorios etc...
+- theme-select: um plugin que permite selecionar e trocar entre os temas do thems.lua
 - theme: o tema de cores, eldritch o padrao e gruvbox posde botar a vontade
 - treesitter: organiza seu codigo para analize, aparensia e organizacao
 
