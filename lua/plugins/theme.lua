@@ -28,7 +28,6 @@ return {
   },
   {
     'catppuccin/nvim',
-    name = 'Catppuccin',
   },
   {
     'neanias/everforest-nvim',
@@ -41,10 +40,11 @@ return {
   },
   {
     'olivercederborg/poimandres.nvim',
-    name = 'Poimandres',
   },
   {
     'Mofiqul/dracula.nvim',
-    name = 'Dracula',
+  },
+  {
+    'harshrajsachan/omni.nvim',
   },
 }

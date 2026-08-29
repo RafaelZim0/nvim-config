@@ -22,3 +22,4 @@ vim.opt.pumheight = 10 --aumenta o tamanho dos pop ups
 vim.opt.termguicolors = true --seta a cor para realse de grupos
 vim.opt.formatoptions:remove { 'c', 'r', 'o' } --desativa a criaçao de atalhos nos modos de comando, rescrita e operaçao
 vim.opt.autochdir = true --muda de diretorio automaticamente
+vim.opt.scrolloff = 20

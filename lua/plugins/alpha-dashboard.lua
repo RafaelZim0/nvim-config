@@ -77,7 +77,7 @@ return {
             icon = '󰭷  ',
             desc = 'find text',
             key = 'g',
-            action = 'telescope live_grep',
+            action = 'Telescope live_grep',
           },
 
           {
@@ -88,18 +88,18 @@ return {
           },
 
           {
-            icon = '  ',
+            icon = '󰏘  ',
             desc = 'themes',
             key = 't',
             action = 'Themery',
           },
 
-          {
-            icon = '  ',
-            desc = 'daily',
-            key = 'd',
-            action = 'Calendar',
-          },
+          --{
+          --  icon = '  ',
+          --  desc = 'daily',
+          --  key = 'd',
+          --  action = 'Calendar',
+          --},
 
           {
             icon = '󰒲  ',

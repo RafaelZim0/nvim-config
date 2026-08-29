@@ -102,6 +102,20 @@ return {
       })
     end, { desc = 'Fuzzily search in current buffer' })
 
+    -- buscar arquivos na home
+    vim.keymap.set('n', '<leader>fF', function()
+      builtin.find_files {
+        cwd = vim.env.HOME,
+      }
+    end, { desc = 'Telescope home files' })
+
+    -- grep na home
+    vim.keymap.set('n', '<leader>fG', function()
+      builtin.live_grep {
+        cwd = vim.env.HOME,
+      }
+    end, { desc = 'Telescope home grep' })
+
     -- It's also possible to pass additional configuration options.
     --  See `:help telescope.builtin.live_grep()` for information about particular keys
     vim.keymap.set('n', '<leader>f/', function()

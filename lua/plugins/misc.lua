@@ -27,15 +27,35 @@ return {
     opts = {},
   },
   {
-    -- animaçao para o cursor, lindo demais
     'sphamba/smear-cursor.nvim',
     opts = {
+      -- Movimento principal
+      stiffness = 0.7,
+      trailing_stiffness = 0.5,
+      -- Movimento no Insert Mode
+      stiffness_insert_mode = 0.65,
+      trailing_stiffness_insert_mode = 0.5,
+      -- Suavidade
+      damping = 0.88,
+      damping_insert_mode = 0.9,
+      -- Não deixa o cursor ficar "eternamente" deslizando
+      distance_stop_animating = 0.5,
+      -- Animação entre buffers/janelas
       smear_between_buffers = true,
       smear_between_neighbor_lines = true,
+      -- Mantém o smear coerente durante scroll
       scroll_buffer_space = true,
-      legacy_computing_symbols_support = false,
+      -- Insert Mode também fica animado
       smear_insert_mode = true,
-      cursor_color = '#37F499',
+      -- Deixa o rastro combinando com o cursor
+      cursor_color = '#37f499',
+      -- Atualização suficientemente rápida sem exagerar no CPU
+      time_interval = 17,
+      -- Visual
+      legacy_computing_symbols_support = true,
+      -- Partículas desligadas:
+      -- o efeito fica mais elegante e menos "carnaval"
+      particles_enabled = true,
     },
   },
   {
